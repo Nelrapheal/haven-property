@@ -1,0 +1,6 @@
+{
+  "name": "Haven Property",
+  "description": "The right space. The right move. Contemporary Nigerian real estate agency for rooms, apartments, flats, and houses for rent or sale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
